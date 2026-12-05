@@ -1,2 +1,26 @@
-# drafter-deployment-template-v1
-Your first Drafter website!
+# Business Acquisition Analyzer
+
+**Author:** Dawson Graditor (dgrad@udel.edu)
+
+**Live website:** https://dgraditor07.github.io/business-acquisition-analyzer/
+
+**Video walkthrough:** PASTE_NEW_DRIVE_LINK_HERE
+
+## What it does
+Enter a small-business deal's numbers (revenue, EBITDA, purchase price, debt %,
+interest rate, growth rate, exit multiple, years held). The site projects
+profit and debt year by year, then shows the investor's MOIC, IRR, and a
+Strong Buy / Maybe / Pass rating against a target IRR.
+
+## Features
+- Add, view, edit, and delete deals
+- Year-by-year projection table with a warning when interest is bigger than profit
+- Compare page that ranks all deals by IRR or MOIC and picks the best one
+- Settings for target IRR and how deals are ranked
+- Input checking with clear error messages
+
+## Files
+- `main.py`: the Drafter website and its unit tests
+- `week10_brainstorm.docx`, `week11_design.docx`: planning documents
+
+*Educational estimate only, not financial advice.*
