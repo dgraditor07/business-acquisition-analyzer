@@ -37,6 +37,78 @@ set_site_information(
 hide_debug_information()
 set_website_title("Business Acquisition Analyzer")
 
+add_website_css("""
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
+body > div, .container {
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+h1 {
+    color: #1e3a5f;
+    border-bottom: 3px solid #2e7d32;
+    padding-bottom: 10px;
+}
+h2 {
+    color: #2e7d32;
+}
+h3 {
+    color: #1e3a5f;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+th {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+button, input[type="submit"] {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    margin: 4px;
+    cursor: pointer;
+}
+button:hover, input[type="submit"]:hover {
+    background-color: #2e7d32;
+}
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 25px 0 15px 0;
+}
+""")
+
 # ---------- Global CONSTANTS (allowed; global variables are not) ----------
 INDUSTRIES = ["HVAC", "Plumbing", "Cleaning", "Landscaping", "Med Spa",
               "Contractor", "Other"]
