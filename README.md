@@ -4,7 +4,7 @@
 
 **Live website:** https://dgraditor07.github.io/business-acquisition-analyzer/
 
-**Video walkthrough:** PASTE_NEW_DRIVE_LINK_HERE
+**Video walkthrough:** https://drive.google.com/file/d/1KxSBM4DzC-G7mRnRaT3qP1ey_WiEgZTP/view?usp=sharing
 
 ## What it does
 Enter a small-business deal's numbers (revenue, EBITDA, purchase price, debt %,
