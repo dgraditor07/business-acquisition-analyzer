@@ -38,7 +38,8 @@ set_site_information(
              "Claude (AI) was used to help write and explain the code. "
              "The full conversations are uploaded to this repository.",
              "CFI free LBO guides, for checking the finance logic"],
-    planning=["week10_brainstorm.docx", "week11_design.docx"],
+    planning=["week10_brainstorm.docx", "week11_design.docx",
+             "week13_user_feedback.pdf", "week14_update.pdf"],
     links=["https://github.com/dgraditor07/business-acquisition-analyzer",
            "https://drive.google.com/file/d/1KxSBM4DzC-G7mRnRaT3qP1ey_WiEgZTP/view?usp=sharing"]
 )
