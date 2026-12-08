@@ -41,7 +41,7 @@ set_site_information(
     planning=["week10_brainstorm.docx", "week11_design.docx",
              "week13_user_feedback.pdf", "week14_update.pdf"],
     links=["https://github.com/dgraditor07/business-acquisition-analyzer",
-           "https://drive.google.com/file/d/1KxSBM4DzC-G7mRnRaT3qP1ey_WiEgZTP/view?usp=sharing"]
+           "https://drive.google.com/file/d/1k5xQK408a99oqbsobdrl19py8WLIBAYi/view?usp=drive_link"]
 )
 hide_debug_information()
 set_website_title("Business Acquisition Analyzer")
