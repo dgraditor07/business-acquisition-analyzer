@@ -22,5 +22,8 @@ Strong Buy / Maybe / Pass rating against a target IRR.
 ## Files
 - `main.py`: the Drafter website and its unit tests
 - `week10_brainstorm.docx`, `week11_design.docx`: planning documents
+- `week13_user_feedback.pdf`: user testing feedback
+- `week14_update.pdf`: updates and reflection after feedback
+- `llm conversation.docx`: my full conversations with AI (Claude)
 
 *Educational estimate only, not financial advice.*
