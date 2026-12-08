@@ -264,6 +264,7 @@ body, body > div, input, select, textarea, th, td, tr, .navbar,
 html.dark-mode .show-dark { display: inline; }
 html.dark-mode .show-light { display: none; }
 html.dark-mode body { background-color: #0f172a; color: #e5e7eb; }
+html.dark-mode .drafter-body-- { color: #e5e7eb; }
 html.dark-mode body > div { background-color: #1e293b; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5); }
 html.dark-mode [id="--drafter-initial-loading-white-screen"] { background-color: rgba(15, 23, 42, 0.8); }
 html.dark-mode h1 { color: #93c5fd; border-bottom-color: #4ade80; }
